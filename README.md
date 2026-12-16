@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/shivam-s-140466190/"><b>LinkedIn</b></a> &nbsp; / &nbsp;
-  <a href="mailto:shivam628m@gmail.com"><b>Get in touch</b></a> &nbsp; / &nbsp;
+  <a href="mailto:shivam628m@gmail.com"><b>Get in touch: shivam628m@gmail.com</b></a> &nbsp; / &nbsp;
   <a href="https://github.com/Shiv-25-AI?tab=repositories"><b>Explore my work</b></a>
 </p>
 
