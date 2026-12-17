@@ -1,14 +1,13 @@
 {
   "username": "Shiv-25-AI",
-  "generated_on_utc": "2026-12-16",
-  "window_start": "2025-12-17",
-  "window_end": "2026-12-16",
-  "total": 25,
-  "active_days": 8,
-  "current_streak": 1,
+  "generated_on_utc": "2026-12-17",
+  "window_start": "2025-12-18",
+  "window_end": "2026-12-17",
+  "total": 30,
+  "active_days": 9,
+  "current_streak": 2,
   "longest_streak_in_window": 3,
   "days": {
-    "2025-12-17": 0,
     "2025-12-18": 0,
     "2025-12-19": 0,
     "2025-12-20": 0,
@@ -372,6 +371,7 @@
     "2026-12-13": 0,
     "2026-12-14": 0,
     "2026-12-15": 0,
-    "2026-12-16": 1
+    "2026-12-16": 4,
+    "2026-12-17": 2
   }
 }
